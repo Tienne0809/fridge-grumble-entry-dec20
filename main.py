@@ -1,7 +1,7 @@
 """What the Fridge Grumbles at 2 AM — one line, the fridge's own voice."""
 
 LINE = (
-    "2 AM. You open me, stare at Tuesday's leftovers, close me, "
+    "2 AM. You open me, stare at the same leftovers, close me, "
     "then reopen me like I restocked out of spite. I didn't."
 )
 
