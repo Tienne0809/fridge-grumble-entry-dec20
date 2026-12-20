@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/Tienne0809/fridge-grumble-entry-dec20)
 [![Entry: one line](https://img.shields.io/badge/Entry-one%20line-green.svg)](https://github.com/Tienne0809/fridge-grumble-entry-dec20)
 
-> 2 AM. You open me, stare at Tuesday's leftovers, close me, then reopen me like I restocked out of spite. I didn't.
+> 2 AM. You open me, stare at the same leftovers, close me, then reopen me like I restocked out of spite. I didn't.
 
 ## Run
 
